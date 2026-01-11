@@ -1,0 +1,71 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# ========================
+# Generated Data Files
+# ========================
+data/*.json
+data/*.csv
+data/*.txt
+
+# ========================
+# Output Files
+# ========================
+output/
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ========================
+# OS Generated
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# Docker
+# ========================
+# Ignore volume data if stored locally
+namenode_data/
+datanode_data/
+metastore_db_data/
+
+# ========================
+# Logs
+# ========================
+*.log
+logs/
+
+# ========================
+# Secrets / Credentials
+# ========================
+.env
+*.pem
+*.key
+secrets/
+
+# ========================
+# Temporary Files
+# ========================
+*.tmp
+*.temp
+*.bak
